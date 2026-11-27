@@ -41,6 +41,7 @@
 | [🌙 **月光浮空岛**](./projects/moonlit-floating-island/) | 可探索并点亮魔法水晶的动态 3D 浮空岛 | 3D 创意实验 | Three.js · WebGL · GLSL | [运行说明](./projects/moonlit-floating-island/README.md) |
 | [🕳️ **坠入黑洞**](./projects/drop-into-black-hole/) | 可观察引力透镜并穿越事件视界的黑洞体验 | 3D 创意实验 | Three.js · WebGL2 · GLSL | [运行说明](./projects/drop-into-black-hole/README.md) |
 | [🌷 **Yiyi 的花园**](./projects/yiyi-garden/) | 在花园里散步、切换天气或自动巡游 | 3D 互动体验 | Three.js · Electron | [网页 / Windows 版](./projects/yiyi-garden/README.md) |
+| [🎄 **圣诞树 · 演示版**](./projects/christmas-tree/) | 用粒子和彩灯呈现的互动圣诞树 | 3D 创意实验 | 单文件 HTML | [运行说明](./projects/christmas-tree/README.md) |
 
 <!--
 新增作品时，可以复制下面这一行：
@@ -111,6 +112,7 @@ ai-coding-playground/
 │   ├── moonlit-floating-island/
 │   │   ├── README.md
 │   │   └── index.html
+│   ├── christmas-tree/
 │   ├── yiyi-garden/
 │   └── drop-into-black-hole/
 │       ├── README.md
