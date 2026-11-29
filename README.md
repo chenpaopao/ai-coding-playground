@@ -43,6 +43,7 @@
 | [🌷 **Yiyi 的花园**](./projects/yiyi-garden/) | 在花园里散步、切换天气或自动巡游 | 3D 互动体验 | Three.js · Electron | [网页 / Windows 版](./projects/yiyi-garden/README.md) |
 | [🎄 **圣诞树 · 演示版**](./projects/christmas-tree/) | 用粒子和彩灯呈现的互动圣诞树 | 3D 创意实验 | 单文件 HTML | [运行说明](./projects/christmas-tree/README.md) |
 | [🎹 **钢琴演奏家**](./projects/pianist/) | 在浏览器里弹钢琴、跟练和播放乐谱 | 音乐互动 | HTML · Web Audio | [运行说明](./projects/pianist/README.md) |
+| [🧧 **新年贺卡**](./projects/new-year-card/) | 填写姓名和祝福语，制作中式电子贺卡 | 节日互动 | 单文件 HTML | [运行说明](./projects/new-year-card/README.md) |
 
 <!--
 新增作品时，可以复制下面这一行：
@@ -113,6 +114,7 @@ ai-coding-playground/
 │   ├── moonlit-floating-island/
 │   │   ├── README.md
 │   │   └── index.html
+│   ├── new-year-card/
 │   ├── pianist/
 │   ├── christmas-tree/
 │   ├── yiyi-garden/
