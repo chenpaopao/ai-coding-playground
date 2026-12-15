@@ -44,6 +44,7 @@
 | [🎄 **圣诞树 · 演示版**](./projects/christmas-tree/) | 用粒子和彩灯呈现的互动圣诞树 | 3D 创意实验 | 单文件 HTML | [运行说明](./projects/christmas-tree/README.md) |
 | [🎹 **钢琴演奏家**](./projects/pianist/) | 在浏览器里弹钢琴、跟练和播放乐谱 | 音乐互动 | HTML · Web Audio | [运行说明](./projects/pianist/README.md) |
 | [🧧 **新年贺卡**](./projects/new-year-card/) | 填写姓名和祝福语，制作中式电子贺卡 | 节日互动 | 单文件 HTML | [运行说明](./projects/new-year-card/README.md) |
+| [**潮游**](./projects/chaoyou/) | 《潮游》网页演示版 | 网页演示 | HTML | [运行说明](./projects/chaoyou/README.md) |
 
 <!--
 新增作品时，可以复制下面这一行：
@@ -115,6 +116,7 @@ ai-coding-playground/
 │   │   ├── README.md
 │   │   └── index.html
 │   ├── new-year-card/
+│   ├── chaoyou/
 │   ├── pianist/
 │   ├── christmas-tree/
 │   ├── yiyi-garden/
