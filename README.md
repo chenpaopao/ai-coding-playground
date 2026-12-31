@@ -46,6 +46,7 @@
 | [🧧 **新年贺卡**](./projects/new-year-card/) | 填写姓名和祝福语，制作中式电子贺卡 | 节日互动 | 单文件 HTML | [运行说明](./projects/new-year-card/README.md) |
 | [**潮游**](./projects/chaoyou/) | 《潮游》网页演示版 | 网页演示 | HTML | [运行说明](./projects/chaoyou/README.md) |
 | [🪐 **太阳系漫游**](./projects/solar-voyage/) | 在浏览器中探索太阳系 | 网页演示 | 单文件 HTML | [运行说明](./projects/solar-voyage/README.md) |
+| [🌍 **下一圈，2027**](./projects/next-orbit-2027/) | 迎接 2027 年的跨年主题网页 | 网页演示 | 单文件 HTML | [运行说明](./projects/next-orbit-2027/README.md) |
 
 <!--
 新增作品时，可以复制下面这一行：
@@ -119,6 +120,7 @@ ai-coding-playground/
 │   ├── new-year-card/
 │   ├── chaoyou/
 │   ├── solar-voyage/
+│   ├── next-orbit-2027/
 │   ├── pianist/
 │   ├── christmas-tree/
 │   ├── yiyi-garden/
