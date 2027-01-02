@@ -47,6 +47,7 @@
 | [**潮游**](./projects/chaoyou/) | 《潮游》网页演示版 | 网页演示 | HTML | [运行说明](./projects/chaoyou/README.md) |
 | [🪐 **太阳系漫游**](./projects/solar-voyage/) | 在浏览器中探索太阳系 | 网页演示 | 单文件 HTML | [运行说明](./projects/solar-voyage/README.md) |
 | [🌍 **下一圈，2027**](./projects/next-orbit-2027/) | 迎接 2027 年的跨年主题网页 | 网页演示 | 单文件 HTML | [运行说明](./projects/next-orbit-2027/README.md) |
+| [❄️ **雪线之下**](./projects/snowline/) | 下载后用浏览器打开即可体验 | 网页演示 | 单文件 HTML | [运行说明](./projects/snowline/README.md) |
 
 <!--
 新增作品时，可以复制下面这一行：
@@ -121,6 +122,7 @@ ai-coding-playground/
 │   ├── chaoyou/
 │   ├── solar-voyage/
 │   ├── next-orbit-2027/
+│   ├── snowline/
 │   ├── pianist/
 │   ├── christmas-tree/
 │   ├── yiyi-garden/
